@@ -1,0 +1,55 @@
+# Environment variables (секреты!)
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# SQLite databases
+*.db
+*.db-wal
+*.db-shm
+database/*.db
+database/*.db-wal
+database/*.db-shm
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+bot.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.tar.gz
+*.whl
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Misc
+*.bak
+*.tmp
+*.temp
+.claude/
+CLAUDE.md
